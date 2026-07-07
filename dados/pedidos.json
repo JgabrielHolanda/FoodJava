@@ -1,0 +1,133 @@
+[
+  {
+    "id": "9FF07B",
+    "pedidoCliente": [
+      {
+        "nome": "Suco de Cajá",
+        "descricao": "Suco natural de cajá com gelo, levemente adocicado e com o sabor único da fruta nativa. 500ml.",
+        "preco": 8.0,
+        "categoria": "BEBIDAS",
+        "disponivel": true
+      }
+    ],
+    "cliente": {
+      "endereco": "Mario Melo",
+      "historicoPedido": [],
+      "nome": "arthur",
+      "cpf": "41466469013",
+      "email": "arthur@",
+      "senha": "12345678"
+    },
+    "statusPedido": "ENTREGUE",
+    "dataHora": "2026-06-15T03:16:25.959100800",
+    "valorTotal": 8.0
+  },
+  {
+    "id": "C2DF38",
+    "pedidoCliente": [
+      {
+        "nome": "Refrigerante Lata",
+        "descricao": "Coca-Cola, Guaraná Antarctica ou Sprite. Informe a preferência no campo de observações do pedido. 350ml.",
+        "preco": 5.5,
+        "categoria": "BEBIDAS",
+        "disponivel": true
+      }
+    ],
+    "cliente": {
+      "endereco": "Mario Melo",
+      "historicoPedido": [],
+      "nome": "arthur",
+      "cpf": "41466469013",
+      "email": "arthur@",
+      "senha": "12345678"
+    },
+    "statusPedido": "CANCELADO",
+    "dataHora": "2026-06-15T04:12:04.454540500",
+    "valorTotal": 5.5
+  },
+  {
+    "id": "BE2E55",
+    "pedidoCliente": [
+      {
+        "nome": "Moqueca de Camarão",
+        "descricao": "Camarões frescos cozidos em leite de coco, azeite de dendê, tomate e coentro. Acompanha arroz e pirão.",
+        "preco": 62.0,
+        "categoria": "PRATO_PRINCIPAL",
+        "disponivel": true
+      },
+      {
+        "nome": "Mungunzá",
+        "descricao": "Sobremesa típica nordestina feita com milho branco, leite de coco, canela e açúcar. Servida fria.",
+        "preco": 10.0,
+        "categoria": "SOBREMESA",
+        "disponivel": true,
+        "imagemPath": "exemplos-json/imagens/munguzza.jpg"
+      },
+      {
+        "nome": "Água de Coco",
+        "descricao": "Água de coco natural, servida na própria embalagem refrigerada. 330ml.",
+        "preco": 6.0,
+        "categoria": "BEBIDAS",
+        "disponivel": true
+      },
+      {
+        "nome": "Refrigerante Lata",
+        "descricao": "Coca-Cola, Guaraná Antarctica ou Sprite. Informe a preferência no campo de observações do pedido. 350ml.",
+        "preco": 5.5,
+        "categoria": "BEBIDAS",
+        "disponivel": true
+      }
+    ],
+    "cliente": {
+      "endereco": "Mario Melo",
+      "historicoPedido": [],
+      "nome": "arthur",
+      "cpf": "41466469013",
+      "email": "arthur@",
+      "senha": "12345678"
+    },
+    "statusPedido": "ENTREGUE",
+    "dataHora": "2026-06-15T20:30:42.500769900",
+    "valorTotal": 83.5
+  },
+  {
+    "id": "9BE731",
+    "pedidoCliente": [
+      {
+        "nome": "Caldinho de Feijão",
+        "descricao": "Caldo de feijão preto encorpado com bacon, calabresa e um toque de coentro. Acompanha torradas.",
+        "preco": 15.9,
+        "categoria": "ENTRADA",
+        "disponivel": true,
+        "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Caldo_de_feijão.png"
+      },
+      {
+        "nome": "Porção de Macaxeira Frita",
+        "descricao": "Macaxeira (mandioca) frita na hora, super crocante por fora e macia por dentro. Perfeita para petiscar.",
+        "preco": 24.9,
+        "categoria": "ENTRADA",
+        "disponivel": true,
+        "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Macaxeira_frita.png"
+      },
+      {
+        "nome": "Refrigerante (Lata 350ml)",
+        "descricao": "Coca-Cola, Guaraná, Fanta ou Sprite. Bem gelado para acompanhar a tua refeição.",
+        "preco": 6.5,
+        "categoria": "BEBIDAS",
+        "disponivel": true,
+        "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Refrigerante.png"
+      }
+    ],
+    "cliente": {
+      "endereco": "Mario Melo",
+      "historicoPedido": [],
+      "nome": "arthur",
+      "cpf": "41466469013",
+      "email": "arthur@",
+      "senha": "12345678"
+    },
+    "statusPedido": "ENTREGUE",
+    "dataHora": "2026-06-25T13:00:40.410360300",
+    "valorTotal": 47.3
+  }
+]

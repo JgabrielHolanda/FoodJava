@@ -1,0 +1,106 @@
+[
+  {
+    "nome": "Água de Coco Natural",
+    "descricao": "Água de coco super gelada e refrescante. Servida no copo de 400ml.",
+    "preco": 8.5,
+    "categoria": "BEBIDAS",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Água_de_coco.png"
+  },
+  {
+    "nome": "Refrigerante (Lata 350ml)",
+    "descricao": "Coca-Cola, Guaraná, Fanta ou Sprite. Bem gelado para acompanhar a tua refeição.",
+    "preco": 6.5,
+    "categoria": "BEBIDAS",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Refrigerante.png"
+  },
+  {
+    "nome": "Suco Natural de Caju",
+    "descricao": "Suco feito com a polpa fresca do caju, docinho e refrescante (copo 400ml)",
+    "preco": 9.9,
+    "categoria": "BEBIDAS",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Suco_de_caju.png"
+  },
+  {
+    "nome": "Suco de Umbu",
+    "descricao": "Refrescante suco de umbu, fruta típica da caatinga, com aquele toque azedinho perfeito.",
+    "preco": 10.9,
+    "categoria": "BEBIDAS",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Suco_de_umbu.png"
+  },
+  {
+    "nome": "Caldinho de Feijão",
+    "descricao": "Caldo de feijão preto encorpado com bacon, calabresa e um toque de coentro. Acompanha torradas.",
+    "preco": 15.9,
+    "categoria": "ENTRADA",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Caldo_de_feijão.png"
+  },
+  {
+    "nome": "Porção de Macaxeira Frita",
+    "descricao": "Macaxeira (mandioca) frita na hora, super crocante por fora e macia por dentro. Perfeita para petiscar.",
+    "preco": 24.9,
+    "categoria": "ENTRADA",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Macaxeira_frita.png"
+  },
+  {
+    "nome": "Baião de Dois Tradicional",
+    "descricao": "A clássica mistura de arroz e feijão de corda, generosa em queijo coalho, carne seca e temperos da casa.",
+    "preco": 45.9,
+    "categoria": "PRATO_PRINCIPAL",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Baião_de_dois.png"
+  },
+  {
+    "nome": "Carne de Sol na Chapa",
+    "descricao": "Suculenta carne de sol acebolada servida na chapa quente. Acompanha macaxeira frita, arroz e farofa.",
+    "preco": 65.9,
+    "categoria": "PRATO_PRINCIPAL",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Carne_de_sol_na_chapa.png"
+  },
+  {
+    "nome": "Frango Assado Caipira",
+    "descricao": "Pedaços de frango caipira assados lentamente com temperos regionais. Acompanha pirão e arroz branco.",
+    "preco": 49.9,
+    "categoria": "PRATO_PRINCIPAL",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Frango_assado_caipira.png"
+  },
+  {
+    "nome": "Moqueca de Camarão",
+    "descricao": "Camarões frescos cozidos no azeite de dendê e leite de coco com pimentões e coentro. Acompanha arroz e farofa.",
+    "preco": 89.9,
+    "categoria": "PRATO_PRINCIPAL",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Moqueca_de_camarão.png"
+  },
+  {
+    "nome": "Cartola Nordestina",
+    "descricao": "Clássica sobremesa de banana frita com queijo manteiga derretido, polvilhada com açúcar e canela.",
+    "preco": 22.9,
+    "categoria": "SOBREMESA",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Cartola.png"
+  },
+  {
+    "nome": "Mungunzá Doce",
+    "descricao": "Doce cremoso e reconfortante feito com milho branco, leite de coco, leite condensado, cravo e canela.",
+    "preco": 18.9,
+    "categoria": "SOBREMESA",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Mungunzá.png"
+  },
+  {
+    "nome": "Pudim de Leite Condensado",
+    "descricao": "O clássico pudim liso e sem furinhos, banhado numa deliciosa calda de caramelo caseira.",
+    "preco": 14.9,
+    "categoria": "SOBREMESA",
+    "disponivel": true,
+    "imagemPath": "file:/C:/Users/gsilv/Downloads/Design%20sem%20nome%20(1)/Pudim.png"
+  }
+]
