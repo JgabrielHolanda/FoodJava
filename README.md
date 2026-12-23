@@ -4,12 +4,46 @@ Aplicação desktop para gerenciar pedidos de um restaurante. O cliente escolhe 
 
 Desenvolvi este projeto individualmente na disciplina de Programação Orientada a Objetos do IFPB, Campus Monteiro. Iniciei a implementação por conta própria e usei inteligência artificial como apoio nas etapas seguintes.
 
+## FoodJava em funcionamento
+
+| Cardápio do cliente | Painel do gerente |
+| :--- | :--- |
+| [![Cardápio com fotos, preços e botão para adicionar ao pedido](docs/imagens/cardapio.webp)](docs/imagens/cardapio.webp) | [![Painel com um pedido cancelado e outro entregue](docs/imagens/painel.webp)](docs/imagens/painel.webp) |
+| O cliente escolhe os itens e acompanha a quantidade no carrinho. | O gerente filtra pedidos e atualiza o andamento de cada entrega. |
+
+<details>
+<summary>Ver login, histórico do cliente e gestão do cardápio</summary>
+
+### Acesso ao sistema
+
+![Tela de entrada com acesso ao cadastro de clientes](docs/imagens/login.webp)
+
+### Histórico do cliente
+
+O cliente pode consultar os itens do pedido e solicitar o cancelamento enquanto aguarda a confirmação.
+
+![Pedido com três itens no valor de R$ 24,90 aguardando confirmação](docs/imagens/historico.webp)
+
+### Gestão do cardápio
+
+O gerente pode cadastrar pratos com foto, remover itens e importar uma lista em JSON.
+
+![Lista de produtos cadastrados, preços e opções de gerenciamento](docs/imagens/gestao.webp)
+
+</details>
+
 ## Fluxo de um pedido
 
-1. O cliente adiciona itens ao carrinho e envia o pedido.
-2. Enquanto o pedido aguarda confirmação, o cliente pode cancelá-lo.
-3. Após a confirmação, o gerente avança o pedido pelas etapas de preparo, saída para entrega e entrega.
-4. O painel permite filtrar os pedidos por status. O total exibido soma os pedidos não cancelados, inclusive os que ainda estão em andamento.
+```mermaid
+flowchart TD
+    A[Aguardando confirmação] --> B[Confirmado]
+    A --> C[Cancelado]
+    B --> D[Em preparo]
+    D --> E[Saiu para entrega]
+    E --> F[Entregue]
+```
+
+No teste de persistência, o painel manteve os dois pedidos após reiniciar a aplicação. O pedido cancelado de R$ 24,90 ficou fora da soma. O entregue de R$ 67,30 correspondeu ao total exibido. O painel também inclui pedidos em andamento no cálculo, por isso o total pode diferir do valor das entregas concluídas.
 
 ## Como executar
 
@@ -29,7 +63,7 @@ Confira se o primeiro comando indica Java 21. Na primeira abertura, configure o 
 
 ## Cardápio de exemplo
 
-A pasta `exemplos-json/` contém um cardápio com 13 itens e as imagens correspondentes. Antes da importação, ajuste os campos `imagemPath` para as URIs locais das imagens no seu computador. No Windows, uma URI tem o formato `file:///C:/Projetos/FoodJava/exemplos-json/imagens/Cartola.png`.
+A pasta `exemplos-json/` contém um cardápio com 13 itens e as imagens correspondentes. Crie uma cópia de `cardapio_exemplo.json` chamada `cardapio_local.json` na mesma pasta. Nessa cópia, ajuste os campos `imagemPath` para as URIs locais das imagens no seu computador. No Windows, uma URI tem o formato `file:///C:/Projetos/FoodJava/exemplos-json/imagens/Cartola.png`.
 
 Entre como gerente, abra a gestão do cardápio e importe o JSON ajustado uma única vez. A importação acrescenta itens à lista atual e pode gerar duplicatas. Para cadastrar uma foto manualmente, use uma imagem de 600 × 400 pixels.
 
