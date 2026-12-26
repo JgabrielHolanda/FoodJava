@@ -63,9 +63,17 @@ Confira se o primeiro comando indica Java 21. Na primeira abertura, configure o 
 
 ## Cardápio de exemplo
 
-A pasta `exemplos-json/` contém um cardápio com 13 itens e as imagens correspondentes. Crie uma cópia de `cardapio_exemplo.json` chamada `cardapio_local.json` na mesma pasta. Nessa cópia, ajuste os campos `imagemPath` para as URIs locais das imagens no seu computador. No Windows, uma URI tem o formato `file:///C:/Projetos/FoodJava/exemplos-json/imagens/Cartola.png`.
+A pasta `exemplos-json/` contém um cardápio com 13 itens e as imagens correspondentes. Os caminhos das fotos são relativos à raiz do projeto, por isso execute a aplicação na pasta que contém o `pom.xml`.
 
-Entre como gerente, abra a gestão do cardápio e importe o JSON ajustado uma única vez. A importação acrescenta itens à lista atual e pode gerar duplicatas. Para cadastrar uma foto manualmente, use uma imagem de 600 × 400 pixels.
+Entre como gerente, abra a gestão do cardápio e importe `cardapio_exemplo.json` uma única vez. A importação acrescenta itens à lista atual e pode gerar duplicatas. Para cadastrar uma foto manualmente, use uma imagem de 600 × 400 pixels.
+
+## Testes
+
+```sh
+mvn test
+```
+
+Os testes verificam o total e as etapas do pedido, o cancelamento, os preços, a validação de CPF e CNPJ, os cadastros recusados e as fotos do cardápio de exemplo. Eles não gravam dados na pasta `dados/`.
 
 ## Organização do código
 
