@@ -56,6 +56,14 @@
             <version>${gson.version}</version>
         </dependency>
 
+        <!-- JUnit: testes automáticos (mvn test) -->
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+
     </dependencies>
 
     <!-- ====================================================
@@ -74,6 +82,13 @@
                     <target>${java.version}</target>
                     <encoding>UTF-8</encoding>
                 </configuration>
+            </plugin>
+
+            <!-- Executa os testes com:  mvn test -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
             </plugin>
 
             <!-- Plugin JavaFX: permite executar com  ./mvnw javafx:run  -->
